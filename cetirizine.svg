@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#eef8ff"/>
+  <rect x="80" y="70" width="640" height="460" rx="24" fill="#fff" stroke="#bdd9ee" stroke-width="4"/>
+  <rect x="190" y="190" width="420" height="170" rx="20" fill="#f7fbff" stroke="#6fa5cd" stroke-width="8"/>
+  <circle cx="280" cy="275" r="28" fill="#86c5e9"/>
+  <circle cx="360" cy="275" r="28" fill="#86c5e9"/>
+  <circle cx="440" cy="275" r="28" fill="#9fddb0"/>
+  <circle cx="520" cy="275" r="28" fill="#9fddb0"/>
+  <text x="400" y="445" text-anchor="middle" font-family="Segoe UI,Arial" font-size="42" fill="#0a4d8f" font-weight="700">Cetirizine</text>
+</svg>

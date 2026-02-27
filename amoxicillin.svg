@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#eef8ff"/>
+  <rect x="80" y="70" width="640" height="460" rx="24" fill="#fff" stroke="#bdd9ee" stroke-width="4"/>
+  <rect x="185" y="180" width="180" height="230" rx="20" fill="#e8f4ff" stroke="#6ea3cb" stroke-width="8"/>
+  <rect x="240" y="140" width="70" height="65" rx="14" fill="#6ea3cb"/>
+  <rect x="435" y="180" width="180" height="230" rx="20" fill="#ecfbef" stroke="#73be83" stroke-width="8"/>
+  <rect x="490" y="140" width="70" height="65" rx="14" fill="#73be83"/>
+  <text x="400" y="465" text-anchor="middle" font-family="Segoe UI,Arial" font-size="42" fill="#0a4d8f" font-weight="700">Amoxicillin</text>
+</svg>

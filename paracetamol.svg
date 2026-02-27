@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#eef8ff"/>
+  <rect x="80" y="70" width="640" height="460" rx="24" fill="#fff" stroke="#bdd9ee" stroke-width="4"/>
+  <rect x="210" y="210" width="380" height="130" rx="65" fill="#f7fbff" stroke="#7cb0d9" stroke-width="8"/>
+  <rect x="400" y="210" width="190" height="130" rx="65" fill="#b9efc4" stroke="#7aca8b" stroke-width="8"/>
+  <text x="400" y="430" text-anchor="middle" font-family="Segoe UI,Arial" font-size="42" fill="#0a4d8f" font-weight="700">Paracetamol</text>
+</svg>

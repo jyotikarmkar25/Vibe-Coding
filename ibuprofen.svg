@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#eef8ff"/>
+  <rect x="80" y="70" width="640" height="460" rx="24" fill="#fff" stroke="#bdd9ee" stroke-width="4"/>
+  <circle cx="295" cy="275" r="85" fill="#fff" stroke="#6aa0ca" stroke-width="12"/>
+  <circle cx="505" cy="275" r="85" fill="#c9f0d1" stroke="#7bc68a" stroke-width="12"/>
+  <text x="400" y="430" text-anchor="middle" font-family="Segoe UI,Arial" font-size="42" fill="#0a4d8f" font-weight="700">Ibuprofen</text>
+</svg>

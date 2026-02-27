@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#eef8ff"/>
+  <rect x="80" y="70" width="640" height="460" rx="24" fill="#fff" stroke="#bdd9ee" stroke-width="4"/>
+  <rect x="340" y="140" width="120" height="280" rx="18" fill="#e8f4ff" stroke="#6ea4cc" stroke-width="8"/>
+  <rect x="365" y="105" width="70" height="42" rx="10" fill="#6ea4cc"/>
+  <rect x="390" y="420" width="20" height="85" rx="10" fill="#6ea4cc"/>
+  <circle cx="400" cy="220" r="24" fill="#9ed9ad"/>
+  <text x="400" y="545" text-anchor="middle" font-family="Segoe UI,Arial" font-size="42" fill="#0a4d8f" font-weight="700">Insulin Pen</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#eef8ff"/>
+  <rect x="80" y="70" width="640" height="460" rx="24" fill="#fff" stroke="#bdd9ee" stroke-width="4"/>
+  <rect x="220" y="190" width="360" height="210" rx="20" fill="#f8fcff" stroke="#73a9d0" stroke-width="8"/>
+  <circle cx="310" cy="295" r="26" fill="#9ad4ea"/>
+  <circle cx="400" cy="295" r="26" fill="#9ad4ea"/>
+  <circle cx="490" cy="295" r="26" fill="#a8e3b5"/>
+  <text x="400" y="460" text-anchor="middle" font-family="Segoe UI,Arial" font-size="42" fill="#0a4d8f" font-weight="700">Aspirin</text>
+</svg>

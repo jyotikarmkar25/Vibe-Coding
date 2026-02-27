@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - Fast Emergency Medicine Delivery System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="checkout">
+  <header class="site-header">
+    <div class="container nav">
+      <h1 class="logo">Fast Emergency Medicine Delivery System</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart <span id="cart-count" class="pill">0</span></a>
+        <a href="checkout.html" class="active">Checkout</a>
+        <a href="tracking.html">Track Order</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-head">
+      <h2>Checkout</h2>
+      <p>Fill in details to place your emergency order.</p>
+    </section>
+
+    <section class="checkout-layout">
+      <div class="card">
+        <h3>Order Summary</h3>
+        <div id="checkout-summary"></div>
+      </div>
+
+      <form id="checkout-form" class="card">
+        <h3>Delivery Details</h3>
+        <label for="fullName">Full Name</label>
+        <input id="fullName" name="fullName" type="text" required>
+
+        <label for="phone">Phone Number</label>
+        <input id="phone" name="phone" type="tel" required>
+
+        <label for="address">Address</label>
+        <textarea id="address" name="address" rows="3" required></textarea>
+
+        <label for="city">City</label>
+        <input id="city" name="city" type="text" required>
+
+        <button type="submit" class="btn primary">Place Order</button>
+        <p id="checkout-message" class="message"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

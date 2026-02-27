@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tracking - Fast Emergency Medicine Delivery System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="tracking">
+  <header class="site-header">
+    <div class="container nav">
+      <h1 class="logo">Fast Emergency Medicine Delivery System</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart <span id="cart-count" class="pill">0</span></a>
+        <a href="checkout.html">Checkout</a>
+        <a href="tracking.html" class="active">Track Order</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-head">
+      <h2>Order Tracking</h2>
+      <p>Track your medicine order in real time.</p>
+    </section>
+
+    <section class="card">
+      <p><strong>Order ID:</strong> <span id="tracking-order-id">-</span></p>
+      <p><strong>Patient:</strong> <span id="tracking-name">-</span></p>
+      <ul id="status-list" class="status-list"></ul>
+      <p id="tracking-note" class="message"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

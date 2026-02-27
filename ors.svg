@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#eef8ff"/>
+  <rect x="80" y="70" width="640" height="460" rx="24" fill="#fff" stroke="#bdd9ee" stroke-width="4"/>
+  <rect x="220" y="170" width="360" height="250" rx="14" fill="#f3fbf5" stroke="#74bc83" stroke-width="8"/>
+  <rect x="260" y="230" width="280" height="54" rx="8" fill="#9fddb0"/>
+  <rect x="260" y="306" width="280" height="54" rx="8" fill="#8ecde5"/>
+  <text x="400" y="455" text-anchor="middle" font-family="Segoe UI,Arial" font-size="42" fill="#0a4d8f" font-weight="700">ORS Sachets</text>
+</svg>

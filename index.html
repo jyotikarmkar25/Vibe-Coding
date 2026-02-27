@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fast Emergency Medicine Delivery System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container nav">
+      <h1 class="logo">Fast Emergency Medicine Delivery System</h1>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="cart.html">Cart <span id="cart-count" class="pill">0</span></a>
+        <a href="checkout.html">Checkout</a>
+        <a href="tracking.html">Track Order</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-badge">24x7 Emergency Support</div>
+      <h2>Emergency Medicine, Delivered in Minutes</h2>
+      <p>Search essential medicines, place order quickly, and track each step live.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#medicine-list">Explore Medicines</a>
+        <a class="btn secondary" href="tracking.html">Track Existing Order</a>
+      </div>
+    </section>
+
+    <section class="quick-stats">
+      <article class="stat-card">
+        <h3>1500+</h3>
+        <p>Daily emergency requests handled</p>
+      </article>
+      <article class="stat-card">
+        <h3>10-30 min</h3>
+        <p>Average rapid delivery window</p>
+      </article>
+      <article class="stat-card">
+        <h3>Trusted</h3>
+        <p>Verified medicine inventory only</p>
+      </article>
+    </section>
+
+    <section class="tip-banner card">
+      <strong>Emergency Tip:</strong>
+      <span id="emergency-tip">Keep basic fever and hydration medicines at home.</span>
+    </section>
+
+    <section class="search-section">
+      <input id="search-input" type="text" placeholder="Search medicine by name or category..." aria-label="Search medicine">
+    </section>
+
+    <section>
+      <div id="medicine-list" class="medicine-grid"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
